@@ -1,4 +1,4 @@
 POST localhost:5000/tarefas
 Content-Type: application/json
 
-{"titulo": "Inserindo primeira tarefa", "descricao": "Tarefa sendo inserida no banco", "concluida": false}
+{"nome": "João Silva", "email": "joao@email.com", "idade": 21}
